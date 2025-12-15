@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV Text Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CSV Text Generator</h1>
+            <p>Upload a CSV file and generate personalized text for each name</p>
+        </header>
+
+        <div class="upload-section">
+            <h2>Step 1: Upload CSV File</h2>
+            <input type="file" id="csvFile" accept=".csv">
+            <div id="namesList" class="names-list"></div>
+        </div>
+
+        <div class="text-section">
+            <h2>Step 2: Enter Your Text Template</h2>
+            <p class="instruction">Use [!!!] as a placeholder for names</p>
+            <textarea id="textInput" rows="10" placeholder="Enter your text here. Use [!!!] where you want to insert names from the CSV file.&#10;&#10;Example:&#10;Hello [!!!],&#10;Welcome to our event!"></textarea>
+        </div>
+
+        <div class="button-section">
+            <button id="generateBtn" disabled>Generate Text</button>
+            <button id="downloadBtn" style="display: none;">Download Result</button>
+        </div>
+
+        <div class="output-section">
+            <h2>Generated Output</h2>
+            <div id="output" class="output"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
